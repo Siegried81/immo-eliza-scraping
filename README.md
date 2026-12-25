@@ -17,7 +17,7 @@ The project is still in progress. The README is written as a working documentati
 
 ## Project Goals
 
-- Collect at least 10,000 unique Belgian properties (currently 16K+ from Immovlan and 6K+ from Zimmo).
+- Collect at least 10,000 unique Belgian properties (currently 16K+ from Immovlan and about 1,100 from Zimmo).
 - Cover all Belgian provinces.
 - Save missing values as `None`.
 - Prefer numerical values where possible.
